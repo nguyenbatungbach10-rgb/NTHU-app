@@ -50,4 +50,4 @@ python -m pytest
 - `GIAI_THICH.md`, `GIAI_THICH_ACCOUNT_CALENDAR.md`, `GIAI_THICH_GPA.md`, `GIAI_THICH_STUDY.md`, `GIAI_THICH_SCHEDULE.md`, `GIAI_THICH_DEADLINE.md`: code walkthroughs (Vietnamese)
 
 ## Team
-Nguyen Ba Tung Bach, Nguyen Duy Manh, Lam Trong Nhan
+Nguyen Duy Manh, Lam Trong Nhan
